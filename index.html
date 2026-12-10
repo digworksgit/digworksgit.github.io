@@ -7,427 +7,369 @@
 <title>DignityWorks Card Gallery</title>
 
 <style>
-
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 :root {
-    --text-main: #ffffff;
-    --text-soft: #c8dcea;
-    --text-muted: #9fc0d2;
-    --card-stock: #f2ede1;
-    --card-edge: #d8d0bf;
+  --text-main: #ffffff;
+  --text-soft: #c8dcea;
+  --text-muted: #9fc0d2;
+  --card-stock: #f2ede1;
+  --card-edge: #d8d0bf;
 }
 
 body {
-    margin: 0;
-    min-height: 100vh;
-
-    background:
-        radial-gradient(
-            circle at top center,
-            #174b66 0%,
-            #071723 48%,
-            #02080d 100%
-        );
-
-    font-family: Arial, Helvetica, sans-serif;
-    color: var(--text-main);
-
-    padding: 40px 24px 70px;
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at top center,
+      #174b66 0%,
+      #071723 48%,
+      #02080d 100%
+    );
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-main);
+  padding: 40px 24px 70px;
 }
 
 /* HEADER */
 
 header {
-    max-width: 1100px;
-    margin: 0 auto 45px;
-    text-align: center;
+  max-width: 1100px;
+  margin: 0 auto 45px;
+  text-align: center;
 }
 
 h1 {
-    margin: 0 0 10px;
-    font-size: clamp(2rem, 5vw, 3.2rem);
-    font-weight: 300;
-    letter-spacing: .02em;
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 300;
+  letter-spacing: .02em;
 }
 
 .subtitle {
-    margin: 0 auto;
-    max-width: 680px;
-    color: var(--text-soft);
-    font-size: 1.05rem;
-    line-height: 1.6;
+  margin: 0 auto;
+  max-width: 680px;
+  color: var(--text-soft);
+  font-size: 1.05rem;
+  line-height: 1.6;
 }
 
 /* GALLERY */
 
 .gallery {
-    width: min(1200px, 100%);
-    margin: 0 auto;
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(auto-fit, minmax(260px, 1fr));
-
-    gap: 30px;
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
 }
 
 /* CARD TILE */
 
 .month-card {
-    display: block;
-
-    color: inherit;
-    text-decoration: none;
-
-    background: rgba(255,255,255,.045);
-
-    border: 1px solid rgba(255,255,255,.10);
-
-    border-radius: 14px;
-
-    padding: 18px;
-
-    transition:
-        transform .3s ease,
-        background .3s ease,
-        border-color .3s ease,
-        box-shadow .3s ease;
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  background: rgba(255,255,255,.045);
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 14px;
+  padding: 18px;
+  transition:
+    transform .3s ease,
+    background .3s ease,
+    border-color .3s ease,
+    box-shadow .3s ease;
 }
 
 .month-card.live:hover,
 .month-card.live:focus-visible {
-    transform: translateY(-5px);
-
-    background: rgba(255,255,255,.075);
-
-    border-color: rgba(159,192,210,.45);
-
-    box-shadow: 0 18px 45px rgba(0,0,0,.35);
+  transform: translateY(-5px);
+  background: rgba(255,255,255,.075);
+  border-color: rgba(159,192,210,.45);
+  box-shadow: 0 18px 45px rgba(0,0,0,.35);
 }
 
 .month-card.live:focus-visible {
-    outline: 3px solid #f5c768;
-    outline-offset: 5px;
+  outline: 3px solid #f5c768;
+  outline-offset: 5px;
 }
 
 /* PHYSICAL CARD THUMBNAIL */
 
 .thumbnail-card {
-    background: var(--card-stock);
-
-    border: 2px solid var(--card-edge);
-
-    border-radius: 7px;
-
-    padding: 5%;
-
-    aspect-ratio: 7 / 5;
-
-    box-shadow: 0 10px 28px rgba(0,0,0,.45);
-
-    overflow: hidden;
+  background: var(--card-stock);
+  border: 2px solid var(--card-edge);
+  border-radius: 7px;
+  padding: 5%;
+  aspect-ratio: 7 / 5;
+  box-shadow: 0 10px 28px rgba(0,0,0,.45);
+  overflow: hidden;
 }
 
 .thumbnail-card img {
-    display: block;
-
-    width: 100%;
-    height: 100%;
-
-    object-fit: cover;
-
-    box-shadow: 0 2px 7px rgba(0,0,0,.22);
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: 0 2px 7px rgba(0,0,0,.22);
 }
 
 /* PLACEHOLDERS */
 
 .placeholder {
-    width: 100%;
-    height: 100%;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-    text-align: center;
-
-    background:
-        linear-gradient(
-            145deg,
-            #e9e2d4,
-            #f8f4eb
-        );
-
-    color: #53636b;
-
-    padding: 20px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(
+      145deg,
+      #e9e2d4,
+      #f8f4eb
+    );
+  color: #53636b;
+  padding: 20px;
 }
 
 .placeholder-month {
-    font-size: 1.25rem;
-    margin-bottom: 8px;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
 }
 
 .placeholder-status {
-    font-size: .85rem;
-    color: #7e8b90;
+  font-size: .85rem;
+  color: #7e8b90;
 }
 
 /* MONTH INFORMATION */
 
 .card-info {
-    padding: 19px 3px 5px;
-    text-align: center;
+  padding: 19px 3px 5px;
+  text-align: center;
 }
 
 .month-name {
-    margin: 0 0 6px;
-
-    font-size: 1.3rem;
-    font-weight: 400;
+  margin: 0 0 6px;
+  font-size: 1.3rem;
+  font-weight: 400;
 }
 
 .theme {
-    margin: 0 0 14px;
-
-    min-height: 1.2em;
-
-    color: var(--text-muted);
-
-    font-size: .96rem;
+  margin: 0 0 14px;
+  min-height: 1.2em;
+  color: var(--text-muted);
+  font-size: .96rem;
 }
 
 .status {
-    display: inline-block;
-
-    color: var(--text-soft);
-
-    font-size: .86rem;
-
-    border-bottom:
-        1px solid rgba(200,220,234,.4);
-
-    padding-bottom: 3px;
+  display: inline-block;
+  color: var(--text-soft);
+  font-size: .86rem;
+  border-bottom:
+    1px solid rgba(200,220,234,.4);
+  padding-bottom: 3px;
 }
 
 .coming-soon {
-    opacity: .68;
+  opacity: .68;
 }
 
 /* FOOTER */
 
 footer {
-    max-width: 900px;
-    margin: 55px auto 0;
-
-    text-align: center;
-
-    color: #7797a8;
-
-    font-size: .82rem;
+  max-width: 900px;
+  margin: 55px auto 0;
+  text-align: center;
+  color: #7797a8;
+  font-size: .82rem;
 }
 
 /* MOBILE */
 
 @media (max-width: 600px) {
+  body {
+    padding: 28px 15px 50px;
+  }
 
-    body {
-        padding: 28px 15px 50px;
-    }
+  header {
+    margin-bottom: 32px;
+  }
 
-    header {
-        margin-bottom: 32px;
-    }
-
-    .gallery {
-        gap: 22px;
-    }
+  .gallery {
+    gap: 22px;
+  }
 }
-
 </style>
 </head>
 
 <body>
 
 <header>
+  <h1>DignityWorks Card Gallery</h1>
 
-    <h1>DignityWorks Card Gallery</h1>
-
-    <p class="subtitle">
-        A growing archive of monthly hospice cards created
-        to offer connection, dignity, and the reminder that
-        someone is thinking of you.
-    </p>
-
+  <p class="subtitle">
+    A growing archive of monthly hospice cards created
+    to offer connection, dignity, and the reminder that
+    someone is thinking of you.
+  </p>
 </header>
-
 
 <main class="gallery">
 
+  <!-- OCTOBER 2026 -->
 
-    <!-- OCTOBER 2026 -->
+  <div class="month-card coming-soon">
 
-    <div class="month-card coming-soon">
+    <div class="thumbnail-card">
+      <div class="placeholder">
 
-        <div class="thumbnail-card">
-
-            <div class="placeholder">
-
-                <div class="placeholder-month">
-                    October 2026
-                </div>
-
-                <div class="placeholder-status">
-                    Original card being added
-                </div>
-
-            </div>
-
+        <div class="placeholder-month">
+          October 2026
         </div>
 
-        <div class="card-info">
-
-            <h2 class="month-name">
-                October 2026
-            </h2>
-
-            <p class="theme">
-                &nbsp;
-            </p>
-
-            <span class="status">
-                Archive coming soon
-            </span>
-
+        <div class="placeholder-status">
+          Original card being added
         </div>
+
+      </div>
+    </div>
+
+    <div class="card-info">
+
+      <h2 class="month-name">
+        October 2026
+      </h2>
+
+      <p class="theme">
+        &nbsp;
+      </p>
+
+      <span class="status">
+        Archive coming soon
+      </span>
+
+    </div>
+  </div>
+
+
+  <!-- NOVEMBER 2026 -->
+
+  <div class="month-card coming-soon">
+
+    <div class="thumbnail-card">
+      <div class="placeholder">
+
+        <div class="placeholder-month">
+          November 2026
+        </div>
+
+        <div class="placeholder-status">
+          Original card being added
+        </div>
+
+      </div>
+    </div>
+
+    <div class="card-info">
+
+      <h2 class="month-name">
+        November 2026
+      </h2>
+
+      <p class="theme">
+        &nbsp;
+      </p>
+
+      <span class="status">
+        Archive coming soon
+      </span>
+
+    </div>
+  </div>
+
+
+  <!-- DECEMBER 2026 - LIVE -->
+
+  <a
+    class="month-card live"
+    href="cards/december/index.html"
+    aria-label="Open December 2026 Thinking of You card"
+  >
+
+    <div class="thumbnail-card">
+
+      <img
+        src="cards/december/DecCover.jpg"
+        alt="December Thinking of You illuminated bridge card"
+      >
 
     </div>
 
+    <div class="card-info">
 
-    <!-- NOVEMBER 2026 -->
+      <h2 class="month-name">
+        December 2026
+      </h2>
 
-    <div class="month-card coming-soon">
+      <p class="theme">
+        Light &amp; Connection
+      </p>
 
-        <div class="thumbnail-card">
-
-            <div class="placeholder">
-
-                <div class="placeholder-month">
-                    November 2026
-                </div>
-
-                <div class="placeholder-status">
-                    Original card being added
-                </div>
-
-            </div>
-
-        </div>
-
-        <div class="card-info">
-
-            <h2 class="month-name">
-                November 2026
-            </h2>
-
-            <p class="theme">
-                &nbsp;
-            </p>
-
-            <span class="status">
-                Archive coming soon
-            </span>
-
-        </div>
+      <span class="status">
+        Open interactive card
+      </span>
 
     </div>
 
-
-    <!-- DECEMBER 2026 - LIVE -->
-
-    <a
-        class="month-card live"
-        href="cards/december/index.html"
-        aria-label="Open December 2026 Thinking of You card"
-    >
-
-        <div class="thumbnail-card">
-
-            <img
-                src="cards/december/DecCover.jpg"
-                alt="December Thinking of You illuminated bridge card"
-            >
-
-        </div>
-
-        <div class="card-info">
-
-            <h2 class="month-name">
-                December 2026
-            </h2>
-
-            <p class="theme">
-                Light &amp; Connection
-            </p>
-
-            <span class="status">
-                Open interactive card
-            </span>
-
-        </div>
-
-    </a>
+  </a>
 
 
-    <!-- JANUARY 2027 -->
+  <!-- JANUARY 2027 - LIVE -->
 
-    <div class="month-card coming-soon">
+  <a
+    class="month-card live"
+    href="cards/january/index.html"
+    aria-label="Open January 2027 Thinking of You card"
+  >
 
-        <div class="thumbnail-card">
+    <div class="thumbnail-card">
 
-            <div class="placeholder">
-
-                <div class="placeholder-month">
-                    January 2027
-                </div>
-
-                <div class="placeholder-status">
-                    In development
-                </div>
-
-            </div>
-
-        </div>
-
-        <div class="card-info">
-
-            <h2 class="month-name">
-                January 2027
-            </h2>
-
-            <p class="theme">
-                The Shared Moon
-            </p>
-
-            <span class="status">
-                Coming soon
-            </span>
-
-        </div>
+      <img
+        src="cards/january/JanCover.jpg"
+        alt="January Thinking of You moonlit winter park card"
+      >
 
     </div>
 
+    <div class="card-info">
+
+      <h2 class="month-name">
+        January 2027
+      </h2>
+
+      <p class="theme">
+        The Shared Moon
+      </p>
+
+      <span class="status">
+        Open interactive card
+      </span>
+
+    </div>
+
+  </a>
 
 </main>
 
-
 <footer>
-    DignityWorks
+  DignityWorks
 </footer>
 
 </body>
